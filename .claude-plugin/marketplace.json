@@ -1,0 +1,16 @@
+{
+  "name": "video-launch-kit-marketplace",
+  "owner": {
+    "name": "Video Launch Kit"
+  },
+  "metadata": {
+    "description": "Video Launch Kit, a plugin for Claude."
+  },
+  "plugins": [
+    {
+      "name": "video-launch-kit",
+      "source": "./plugins/video-launch-kit",
+      "description": "One raw video in, a full launch out: edit, carousel, captions, posting plan, blog post and follow-up drafts, with a setup interview and your approval at every step."
+    }
+  ]
+}

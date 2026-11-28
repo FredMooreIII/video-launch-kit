@@ -1,0 +1,22 @@
+{
+  "name": "2026-01-15 Getting Started",
+  "brand": {
+    "bg": "#1E2A38",
+    "accent": "#F2A541",
+    "text": "#FFFFFF",
+    "muted": "#8A93A0",
+    "cta_text": "#1E2A38",
+    "font_bold": "",
+    "font_regular": "",
+    "logo": "",
+    "handle": "@yourhandle",
+    "footer": "Your sign-off line"
+  },
+  "slides": [
+    {"type": "cover", "kicker": "New to this?", "title": "3 things to know before you start", "subtitle": "Save this for later", "image": "", "image_focus": 0.42},
+    {"type": "point", "number": 1, "title": "Start with the goal", "body": "Know what a good result looks like before you spend a dollar."},
+    {"type": "point", "number": 2, "title": "Ask about the timeline", "body": "Most surprises come from steps nobody mentioned up front."},
+    {"type": "point", "number": 3, "title": "Get it in writing", "body": "A short written plan saves a long conversation later."},
+    {"type": "cta", "title": "Want help with yours?", "body": "Send me a message and I'll walk you through it.", "button": "Message me"}
+  ]
+}

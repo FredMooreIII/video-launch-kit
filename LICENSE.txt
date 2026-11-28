@@ -1,0 +1,13 @@
+VIDEO LAUNCH KIT, A PLUGIN FOR CLAUDE  -  version 2.0.0
+
+Free to use, copy and share, with or without changes.
+
+Provided as is, with no warranty of any kind. You use it at your own risk,
+and nobody who made or shared it is liable for anything that results.
+
+It is not legal, compliance or professional advice. You are responsible
+for what you post, publish or send, and for following the rules of your
+industry and of the platforms you use.
+
+Claude is made by Anthropic. This kit is not made, endorsed or supported
+by Anthropic.
