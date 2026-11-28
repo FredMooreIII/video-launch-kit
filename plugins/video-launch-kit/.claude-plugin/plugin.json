@@ -1,6 +1,8 @@
 {
   "name": "video-launch-kit",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Turns one raw video into a full launch: rough cut with captions and covers, carousel, captions for every platform, a posting plan with calendar reminders, a blog post, and lead follow-up drafts. Starts with a setup interview so everything sounds like you. Every stage is optional, and nothing is posted or sent without your approval.",
-  "author": { "name": "Video Launch Kit" }
+  "author": {
+    "name": "Video Launch Kit"
+  }
 }

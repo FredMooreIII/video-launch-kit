@@ -57,6 +57,10 @@ The full setup guide (6 pages, Mac and Windows) is in [docs/Video Launch Kit Set
 
 Then `/reload-plugins`. Your settings live outside the plugin (in `Documents/Video Launch/launch-profile.md`), so updates never touch them.
 
+## Uninstall
+
+Say **"uninstall Video Launch Kit."** Claude lists what the kit added, asks whether to keep your work (profile, videos, posts), moves files to the Trash or Recycle Bin (nothing is deleted permanently), and removes the plugin last. Raw videos and shared tools like ffmpeg are kept.
+
 ## Good to know
 
 - **Check what it writes.** Claude and speech-to-text can get things wrong. Read every caption, post and email before it goes out.
